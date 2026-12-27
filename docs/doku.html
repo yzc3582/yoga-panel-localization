@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yoga Panel – Documentation</title>
-<meta name="description" content="Installation, use, command line and technology of Yoga Panel for the Lenovo Yoga 7 2-in-1.">
+<title>Yoga Panel L10n – Documentation</title>
+<meta name="description" content="Installation, use, command line and technology of Yoga Panel L10n for the Lenovo Yoga 7 2-in-1.">
 <meta name="theme-color" content="#101014">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238e7cff'/%3E%3Cstop offset='1' stop-color='%2340c8ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M18 5 9 18h6l-2 9 9-13h-6z' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="/yoga-panel/assets/style.css">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 
@@ -26,11 +26,11 @@
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="./"><svg class="logo"><use href="#logo"/></svg>Yoga Panel</a>
+    <a class="brand" href="./"><svg class="logo"><use href="#logo"/></svg>Yoga Panel L10n</a>
     <nav class="links">
       <a href="./">Overview</a>
-      <a href="https://github.com/Jsplice/yoga-panel/releases/latest/download/YogaPanel.zip">Download</a>
-      <a href="https://github.com/Jsplice/yoga-panel">GitHub</a>
+      <a href="https://github.com/yzc3582/yoga-panel-localization/releases/latest/download/YogaPanel.zip">Download</a>
+      <a href="https://github.com/yzc3582/yoga-panel-localization">GitHub</a>
     </nav>
   </div>
 </header>
@@ -57,7 +57,7 @@
 
   <article class="content">
     <h1>Documentation</h1>
-    <p>Yoga Panel consists of two programs that belong together:</p>
+    <p>Yoga Panel L10n consists of two programs that belong together:</p>
     <ul>
       <li><code>YogaPanel.exe</code> – the app with window, charts and tray icon.</li>
       <li><code>yoga.exe</code> – the command line. The app also uses it for actions that need administrator rights.</li>
@@ -66,7 +66,7 @@
 
     <h2 id="installation">Installation</h2>
     <ol>
-      <li><a href="https://github.com/Jsplice/yoga-panel/releases/latest/download/YogaPanel.zip">Download YogaPanel.zip</a>.</li>
+      <li><a href="https://github.com/yzc3582/yoga-panel-localization/releases/latest/download/YogaPanel.zip">Download YogaPanel.zip</a>.</li>
       <li>Extract it into a permanent folder, e.g. <code>C:\Tools\YogaPanel</code>. Both EXE files, plus the <code>zh-Hans</code> and <code>de</code> folders with their language resources, must be in the same folder.</li>
       <li>Start <code>YogaPanel.exe</code>.</li>
     </ol>
@@ -75,7 +75,7 @@
     <p><b>Use the command line anywhere:</b> Add the folder to the PATH variable, then <code>yoga</code> works in every terminal. In PowerShell, do this for your own user:</p>
 <pre><code>[Environment]::SetEnvironmentVariable("Path", $env:Path + ";C:\Tools\YogaPanel", "User")</code></pre>
     <p>Then open a new terminal.</p>
-    <p><b>Lenovo Vantage and Legion Toolkit</b> can stay installed alongside. If two programs set the mode at the same time, the one that wrote last wins. If you use Yoga Panel as a replacement, it is best to uninstall the others.</p>
+    <p><b>Lenovo Vantage and Legion Toolkit</b> can stay installed alongside. If two programs set the mode at the same time, the one that wrote last wins. If you use Yoga Panel L10n as a replacement, it is best to uninstall the others.</p>
 
     <h2 id="app">The app</h2>
     <p>The window has a bar at the top with <b>Refresh</b> (0.5 s, 1 s, 2 s, 5 s) and <b>Time range</b> (1 min to 24 h). Both apply to all charts and are saved. On the right are the battery and all switches; at the bottom is the program list. The app remembers the window size and position.</p>
@@ -174,7 +174,7 @@
 
     <a id="modi"></a><h2 id="modes">Modes explained</h2>
     <h3>Performance mode</h3>
-    <p>The Lenovo mode determines in firmware how much power the chip may draw and how loud the fan may get. The Windows power mode additionally controls how quickly Windows ramps up the clock. Yoga Panel sets both accordingly:</p>
+    <p>The Lenovo mode determines in firmware how much power the chip may draw and how loud the fan may get. The Windows power mode additionally controls how quickly Windows ramps up the clock. Yoga Panel L10n sets both accordingly:</p>
     <div class="tablebox"><table>
       <thead><tr><th>Lenovo mode</th><th>Windows power mode</th><th>Intended for</th></tr></thead>
       <tbody>
@@ -207,7 +207,7 @@
         <tr><td>Autostart</td><td><code>HKCU\Software\Microsoft\Windows\CurrentVersion\Run</code>, entry <code>YogaPanel</code></td></tr>
       </tbody>
     </table></div>
-    <p>Yoga Panel sends nothing to the internet and has no telemetry.</p>
+    <p>Yoga Panel L10n sends nothing to the internet and has no telemetry.</p>
 
     <a id="technik"></a><h2 id="technology">Technology</h2>
     <p>All Lenovo features go through the Lenovo driver <code>\\.\EnergyDrv</code> (<code>AcpiVpc.sys</code>). It passes commands to ACPI methods of the firmware. These calls need no administrator rights. Verified on this device:</p>
@@ -250,7 +250,7 @@
 
     <a id="bauen"></a><h2 id="build">Build it yourself</h2>
     <p>Nothing needs to be installed. <code>build.cmd</code> uses the C# compiler that comes with the .NET Framework in Windows:</p>
-<pre><code>git clone https://github.com/Jsplice/yoga-panel.git
+<pre><code>git clone https://github.com/yzc3582/yoga-panel-localization.git
 cd yoga-panel
 build.cmd</code></pre>
     <p>Afterwards <code>yoga.exe</code> and <code>YogaPanel.exe</code> are in the project folder, together with the <code>zh-Hans</code> and <code>de</code> folders holding the satellite resource assemblies. If the app is running, quit it via the tray menu first, otherwise the file cannot be overwritten.</p>
@@ -277,8 +277,8 @@ build.cmd</code></pre>
 
 <footer>
   <div class="wrap">
-    <span>Yoga Panel · MIT license · not an official Lenovo product</span>
-    <span><a href="./">Overview</a> · <a href="https://github.com/Jsplice/yoga-panel/issues">Report an issue</a></span>
+    <span>Yoga Panel L10n · MIT license · not an official Lenovo product</span>
+    <span><a href="./">Overview</a> · <a href="https://github.com/yzc3582/yoga-panel-localization/issues">Report an issue</a></span>
   </div>
 </footer>
 </body>

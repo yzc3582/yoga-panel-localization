@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yoga Panel – 文档</title>
-<meta name="description" content="面向 Lenovo Yoga 7 2-in-1 的 Yoga Panel 安装、使用、命令行与技术说明。">
+<title>Yoga Panel L10n – 文档</title>
+<meta name="description" content="面向 Lenovo Yoga 7 2-in-1 的 Yoga Panel L10n 安装、使用、命令行与技术说明。">
 <meta name="theme-color" content="#101014">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238e7cff'/%3E%3Cstop offset='1' stop-color='%2340c8ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M18 5 9 18h6l-2 9 9-13h-6z' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="/yoga-panel/assets/style.css">
+<link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
 
@@ -25,11 +25,11 @@
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="./"><svg class="logo"><use href="#logo"/></svg>Yoga Panel</a>
+    <a class="brand" href="./"><svg class="logo"><use href="#logo"/></svg>Yoga Panel L10n</a>
     <nav class="links">
       <a href="./">概览</a>
-      <a href="https://github.com/Jsplice/yoga-panel/releases/latest/download/YogaPanel.zip">下载</a>
-      <a href="https://github.com/Jsplice/yoga-panel">GitHub</a>
+      <a href="https://github.com/yzc3582/yoga-panel-localization/releases/latest/download/YogaPanel.zip">下载</a>
+      <a href="https://github.com/yzc3582/yoga-panel-localization">GitHub</a>
     </nav>
   </div>
 </header><div class="wrap doc">
@@ -54,14 +54,14 @@
 
   <article class="content">
     <h1>文档</h1>
-    <p>Yoga Panel 由两个相互配套的程序组成：</p>
+    <p>Yoga Panel L10n 由两个相互配套的程序组成：</p>
     <ul>
       <li><code>YogaPanel.exe</code> – 包含窗口、图表和托盘图标的应用程序。</li>
       <li><code>yoga.exe</code> – 命令行。该应用程序也会使用它来执行需要管理员权限的操作。</li>
     </ul>
     <div class="callout warn"><p>在 <b>Lenovo Yoga 7 二合一 16ILL10</b>（型号 83JT，Intel Core Ultra “Lunar Lake”）上开发并测试。部分功能可能也适用于其他 Lenovo 设备，但尚未测试。本产品并非 Lenovo 官方产品。</p></div><h2 id="installation">安装</h2>
     <ol>
-      <li><a href="https://github.com/Jsplice/yoga-panel/releases/latest/download/YogaPanel.zip">下载 YogaPanel.zip</a>。</li>
+      <li><a href="https://github.com/yzc3582/yoga-panel-localization/releases/latest/download/YogaPanel.zip">下载 YogaPanel.zip</a>。</li>
       <li>将其解压到一个永久文件夹中，例如 <code>C:\Tools\YogaPanel</code>。两个 EXE 文件，以及包含语言资源的 <code>zh-Hans</code> 和 <code>de</code> 文件夹，都必须位于同一文件夹中。</li>
       <li>启动 <code>YogaPanel.exe</code>。</li>
     </ol>
@@ -70,7 +70,7 @@
     <p><b>在任何地方使用命令行：</b>将该文件夹添加到 PATH 变量中，之后 <code>yoga</code> 即可在任意终端中使用。在 PowerShell 中，请针对自己的用户执行以下操作：</p>
 <pre><code>[Environment]::SetEnvironmentVariable("Path", $env:Path + ";C:\Tools\YogaPanel", "User")</code></pre>
     <p>然后打开一个新终端。</p>
-    <p><b>Lenovo Vantage 和 Legion Toolkit</b> 可以一并安装。如果两个程序同时设置模式，则以最后写入的程序为准。如果您使用 Yoga Panel 替代其他程序，最好先卸载它们。</p><h2 id="app">应用程序</h2>
+    <p><b>Lenovo Vantage 和 Legion Toolkit</b> 可以一并安装。如果两个程序同时设置模式，则以最后写入的程序为准。如果您使用 Yoga Panel L10n 替代其他程序，最好先卸载它们。</p><h2 id="app">应用程序</h2>
     <p>窗口顶部有一个工具栏，包含<b>刷新</b>（0.5 秒、1 秒、2 秒、5 秒）和<b>时间范围</b>（1 分钟至 24 小时）。两者适用于所有图表，并且会保存。右侧显示电池和所有开关；底部是程序列表。应用程序会记住窗口的大小和位置。</p><a id="diagramme"></a><h3 id="charts">图表</h3>
     <div class="tablebox"><table>
       <thead><tr><th>图表</th><th>内容</th></tr></thead>
@@ -154,7 +154,7 @@
         <tr><td><kbd>q</kbd></td><td>退出</td></tr>
       </tbody>
     </table></div><a id="modi"></a><h2 id="modes">模式说明</h2><h3>性能模式</h3>
-    <p>Lenovo 模式会在固件中决定芯片可使用的功耗上限以及风扇的最大噪音。Windows 电源模式还会控制 Windows 提升时钟频率的速度。Yoga Panel 会据此设置两者：</p>
+    <p>Lenovo 模式会在固件中决定芯片可使用的功耗上限以及风扇的最大噪音。Windows 电源模式还会控制 Windows 提升时钟频率的速度。Yoga Panel L10n 会据此设置两者：</p>
     <div class="tablebox"><table>
       <thead><tr><th>Lenovo 模式</th><th>Windows 电源模式</th><th>适用场景</th></tr></thead>
       <tbody>
@@ -182,7 +182,7 @@
         <tr><td>自动启动</td><td><code>HKCU\Software\Microsoft\Windows\CurrentVersion\Run</code>，条目 <code>YogaPanel</code></td></tr>
       </tbody>
     </table></div>
-    <p>Yoga Panel 不会向互联网发送任何数据，也没有遥测功能。</p><a id="technik"></a><h2 id="technology">技术</h2>
+    <p>Yoga Panel L10n 不会向互联网发送任何数据，也没有遥测功能。</p><a id="technik"></a><h2 id="technology">技术</h2>
     <p>所有 Lenovo 功能均通过Lenovo 驱动程序 <code>\\.\EnergyDrv</code> (<code>AcpiVpc.sys</code>) 运行。该驱动程序将命令传递给固件的 ACPI 方法。这些调用无需管理员权限。已在此设备上验证：</p>
     <div class="tablebox"><table>
       <thead><tr><th>IOCTL</th><th>ACPI</th><th>用途</th></tr></thead>
@@ -219,7 +219,7 @@
     </table></div>
     <p>应用程序使用 WinForms/GDI+ 自行绘制所有内容，不依赖外部库。</p><a id="bauen"></a><h2 id="build">自行构建</h2>
     <p>无需安装任何内容。<code>build.cmd</code> 使用 Windows 中 .NET Framework 自带的 C# 编译器：</p>
-<pre><code>git clone https://github.com/Jsplice/yoga-panel.git
+<pre><code>git clone https://github.com/yzc3582/yoga-panel-localization.git
 cd yoga-panel
 build.cmd</code></pre>
     <p>之后，<code>yoga.exe</code> 和 <code>YogaPanel.exe</code> 会出现在项目文件夹中，与存放卫星资源程序集 <code>zh-Hans</code> 和 <code>de</code> 文件夹一同存在。如果应用程序正在运行，请先通过系统托盘菜单退出，否则无法覆盖写入文件。</p><a id="probleme"></a><h2 id="troubleshooting">故障排除</h2><h3>缺少“EnergyDrv 驱动程序”或无法设置模式</h3>
@@ -236,8 +236,8 @@ build.cmd</code></pre>
   </article>
 </div><footer>
   <div class="wrap">
-    <span>Yoga Panel · MIT 许可证 · 非 Lenovo 官方产品</span>
-    <span><a href="./">概览</a> · <a href="https://github.com/Jsplice/yoga-panel/issues">报告问题</a></span>
+    <span>Yoga Panel L10n · MIT 许可证 · 非 Lenovo 官方产品</span>
+    <span><a href="./">概览</a> · <a href="https://github.com/yzc3582/yoga-panel-localization/issues">报告问题</a></span>
   </div>
 </footer>
 </body>
